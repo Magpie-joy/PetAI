@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 数据库
+*.db
+*.sqlite3
+pgdata/
+
+# 上传文件
+uploads/
+data/
+
+# 日志
+logs/
+*.log
+
+# 模型文件
+models/
+*.bin
+*.pth
+*.onnx
+
+# 缓存
+.cache/
+*.cache
+
+# 测试
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 流式输出
+.streamlit/
+frontend/.streamlit/
